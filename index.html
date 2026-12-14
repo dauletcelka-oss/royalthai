@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="robots" content="noindex, nofollow">
+<title>Подарочный сертификат Royal Thai Spa &amp; Esthetic</title>
+<meta name="description" content="Демо, неофициальная страница. Соберите подарочный сертификат и отправьте заявку в WhatsApp.">
+<meta name="theme-color" content="#F4EADD">
+<style>
+/*FONTS*/
+:root{--night:#191715;--gold:#CDA75F;--cream:#F6EBDC;--paper:#F4EADD;--ink:#221E1A;--dim:#6B5F52;--line:#8C7B67}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font:500 18px/1.4 "Ysabeau",system-ui,sans-serif;background:var(--paper);color:var(--ink);overflow-x:clip}
+fieldset{border:0;padding:0;min-width:0}
+button,input,textarea{font:inherit;color:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+.demo{background:var(--ink);color:var(--cream);text-align:center;font-size:16px;line-height:1.3;padding:9px 20px}
+main{max-width:420px;margin:0 auto;padding:20px 20px calc(34px + env(safe-area-inset-bottom))}
+
+/* карточка: размер постоянный, текст внутри подстраивается сам */
+.hold{position:sticky;top:-201px;z-index:2;margin-inline:-20px;padding:0 20px 14px;background:var(--paper)}
+.card{position:relative;height:512px;background:var(--night);color:var(--cream);overflow:hidden;isolation:isolate;font-family:"Forum","Ysabeau",Georgia,serif;font-weight:400;padding:37px 30px 0}
+.edge{position:absolute;inset:15px;border:1px solid var(--gold);pointer-events:none}
+.edge::before,.edge::after{content:"";position:absolute;left:50%;width:1px;height:15px;background:var(--gold)}
+.edge::before{bottom:100%}.edge::after{top:100%}
+.logo{display:block;width:158px;margin:0 auto;color:var(--gold)}
+.card h1{font-weight:400;font-size:25px;line-height:1.1;text-align:center;white-space:nowrap;margin:13px -14px 0}
+.rows{position:absolute;left:30px;right:30px;top:207px}
+.row{display:grid;grid-template-columns:88px minmax(0,1fr);align-items:end;height:48px;border-bottom:1px solid #6D5A37}
+.row dt{font:500 15px/1 "Ysabeau",sans-serif;color:var(--gold);padding-bottom:8px}
+.row dd,.wish{margin:0;overflow:hidden;overflow-wrap:anywhere;hyphens:auto}
+.row dd{font-size:23px;line-height:1.08;max-height:45px;padding-bottom:5px}
+.wish{position:absolute;left:30px;right:30px;top:364px;height:86px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:19px;line-height:1.22}
+.wish span{display:block;max-width:100%}
+.addr{position:absolute;left:30px;right:30px;bottom:29px;text-align:center;font:500 14px/1.2 "Ysabeau",sans-serif;color:var(--gold)}
+.fir{position:absolute;inset:0 0 auto;width:100%;height:150px;z-index:-1;fill:none;stroke:#8F9A78;stroke-width:.8;stroke-linecap:round;opacity:0;transition:opacity .35s}
+.card.ny .fir{opacity:1}
+
+/* вид */
+.kind{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 24px}
+.kind legend{float:left;padding:0;grid-column:1/-1;font-weight:700;margin-bottom:8px}
+.kind input{position:absolute;opacity:0;width:1px;height:1px}
+.kind label{display:flex;align-items:center;justify-content:center;min-height:50px;border:1px solid var(--line);cursor:pointer;font-size:18px}
+.kind label:has(:checked){background:var(--ink);border-color:var(--ink);color:var(--cream);font-weight:700}
+.kind label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:3px}
+
+/* поля */
+.field{display:block;margin-bottom:20px;scroll-margin-top:340px}
+.field span{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:700}
+.field small{font-weight:500;font-size:16px;color:var(--dim);font-variant-numeric:tabular-nums}
+.field input,.field textarea{display:block;width:100%;min-height:50px;margin-top:4px;padding:10px 14px;border:1px solid var(--line);border-radius:0;background:#FFFBF5;font-size:19px;line-height:1.35;appearance:none}
+.field textarea{height:104px;resize:none}
+.field input:focus,.field textarea:focus{outline:2px solid var(--ink);outline-offset:0;border-color:var(--ink)}
+
+.go{display:flex;align-items:center;justify-content:center;min-height:58px;background:var(--ink);color:var(--cream);font-weight:700;font-size:20px;text-decoration:none;text-align:center;transition:background-color .15s}
+@media (hover:hover){.go:hover{background:#45392B}}
+.go:active{transform:scale(.985)}
+.hint{text-align:center;margin-top:12px;font-size:17px;color:var(--dim)}
+
+/* невысокий экран: карточка просто листается вместе со страницей */
+@media (max-height:700px) and (max-width:819px){.hold{position:static}.field{scroll-margin-top:20px}}
+@media (max-width:350px){.card{padding-inline:26px}.rows,.wish,.addr{left:26px;right:26px}.row{grid-template-columns:78px minmax(0,1fr)}.card h1{font-size:22px}}
+@media (min-width:820px){
+  main{max-width:940px;display:grid;grid-template-columns:375px minmax(0,1fr);gap:0 72px;align-items:start;padding-top:44px}
+  .hold{position:sticky;top:30px;grid-row:1/span 3;margin:0;padding:0}
+  .kind{margin-top:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="demo">Демо, неофициальная страница</header>
+<main>
+  <div class="hold">
+    <section class="card ny" id="card" aria-label="Ваш сертификат">
+      <svg class="fir" viewBox="0 0 335 150" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="/*FIR*/"/></svg>
+      <div class="edge" aria-hidden="true"></div>
+      <svg class="logo" viewBox="/*LOGOBOX*/" role="img" aria-label="Royal Thai Spa Esthetic"><g fill="none" stroke="currentColor" stroke-linejoin="round">/*CROWN*/</g><path fill="currentColor" d="/*LETTERS*/"/></svg>
+      <h1>Подарочный сертификат</h1>
+      <dl class="rows">
+        <div class="row"><dt>Кому</dt><dd id="c-to" data-max="23"></dd></div>
+        <div class="row"><dt>От кого</dt><dd id="c-from" data-max="23"></dd></div>
+        <div class="row"><dt id="l-what">Программа</dt><dd id="c-what" data-max="23"></dd></div>
+      </dl>
+      <p class="wish" id="c-wish" data-max="20"><span></span></p>
+      <p class="addr">Алматы, проспект Серкебаева, 101</p>
+    </section>
+  </div>
+
+  <form id="form" autocomplete="off" novalidate>
+    <fieldset class="kind"><legend>Вид сертификата</legend>
+      <label><input type="radio" name="kind" value="ny" checked>Новогодний</label>
+      <label><input type="radio" name="kind" value="plain">Обычный</label>
+    </fieldset>
+    <label class="field"><span>Кому</span><input id="to" type="text" maxlength="40" autocapitalize="words" enterkeyhint="next"></label>
+    <label class="field"><span>От кого</span><input id="from" type="text" maxlength="40" autocapitalize="words" enterkeyhint="next"></label>
+    <label class="field"><span>Программа или сумма</span><input id="what" type="text" maxlength="60" enterkeyhint="next"></label>
+    <label class="field"><span>Пожелание <small id="left" aria-live="off">0 из 120</small></span><textarea id="wish" maxlength="120" rows="3"></textarea></label>
+  </form>
+
+  <div>
+    <a class="go" id="go" href="https://wa.me/77475153131" target="_blank" rel="noopener">Заказать в WhatsApp</a>
+    <p class="hint">Это пример, сертификат оформит администратор</p>
+  </div>
+</main>
+
+<script>
+(() => {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const ids = ['to', 'from', 'what', 'wish'];
+  // лишние пробелы и переносы убираем; половинку эмодзи после обрезки выбрасываем, иначе ссылка не соберётся
+  const clean = (s) => Array.from(s).filter((c) => !/^[\uD800-\uDFFF]$/.test(c)).join('').replace(/\s+/g, ' ').trim();
+  const value = (id) => clean($(id).value);
+
+  /* текст уменьшается, пока не поместится в своё место */
+  const fit = (el) => {
+    const box = el.firstElementChild || el, limit = el.firstElementChild ? el.clientHeight : parseFloat(getComputedStyle(el).maxHeight);
+    let size = +el.dataset.max;
+    el.style.fontSize = `${size}px`;
+    while (size > 10 && box.scrollHeight > limit) { size -= 0.5; el.style.fontSize = `${size}px`; }
+  };
+  const draw = (id) => {
+    const el = $(`c-${id}`), text = value(id);
+    (el.firstElementChild || el).textContent = text;
+    if (id === 'what') $('l-what').textContent = /^\d[\d\s.,]*(₸|тг\.?|тенге|kzt)?$/i.test(text) ? 'Сумма' : 'Программа';
+    fit(el);
+  };
+
+  const end = (s) => (/[.!?…]$/.test(s) ? s : `${s}.`);
+  const link = () => {
+    const v = Object.fromEntries(ids.map((id) => [id, value(id)]));
+    const parts = [v.what ? `Хочу сертификат: ${end(v.what)}` : 'Хочу сертификат.'];
+    if (v.to) parts.push(`Кому: ${end(v.to)}`);
+    if (v.from) parts.push(`От кого: ${end(v.from)}`);
+    if (v.wish) parts.push(`Пожелание: ${end(v.wish)}`);
+    $('go').href = `https://wa.me/77475153131?text=${encodeURIComponent(`Здравствуйте! ${parts.join(' ')}`)}`;
+  };
+  const kind = () => $('card').classList.toggle('ny', document.querySelector('[name=kind]:checked').value === 'ny');
+
+  ids.forEach((id) => $(id).addEventListener('input', () => {
+    draw(id); link();
+    if (id === 'wish') $('left').textContent = `${$('wish').value.length} из 120`;
+  }));
+  document.querySelectorAll('[name=kind]').forEach((r) => r.addEventListener('change', kind));
+  $('form').addEventListener('submit', (e) => e.preventDefault());
+  const all = () => { ids.forEach(draw); $('left').textContent = `${$('wish').value.length} из 120`; kind(); link(); };
+  addEventListener('resize', all); addEventListener('pageshow', all);
+  if (document.fonts) document.fonts.ready.then(all);
+  all();
+})();
+</script>
+</body>
+</html>
